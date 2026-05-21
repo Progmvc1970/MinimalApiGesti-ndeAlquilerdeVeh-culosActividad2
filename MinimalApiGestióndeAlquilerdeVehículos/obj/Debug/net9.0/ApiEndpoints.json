@@ -1,0 +1,326 @@
+[
+  {
+    "ContainingType": "Program\u002B\u003C\u003Ec",
+    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_4",
+    "RelativePath": "",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "AuthEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapAuth\u003Eb__0_0",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "UserLogin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.ClientesEndPoints",
+    "Method": "ObtenerClientes",
+    "RelativePath": "clientes/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Entidades.Cliente, MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.ClientesEndPoints",
+    "Method": "CreateCliente",
+    "RelativePath": "clientes/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Entidades.Cliente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Entidades.Cliente",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.ClientesEndPoints",
+    "Method": "ObtenerClientePorId",
+    "RelativePath": "clientes/{id:int}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Entidades.Cliente",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.ClientesEndPoints",
+    "Method": "ActualizarCliente",
+    "RelativePath": "clientes/{id:int}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "cliente",
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Entidades.Cliente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.ClientesEndPoints",
+    "Method": "BorrarCliente",
+    "RelativePath": "clientes/{id:int}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.VehiculosEndPoints",
+    "Method": "Crear",
+    "RelativePath": "vehiculos/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "crearVehiculoDTO",
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.DTOs.CrearVehiculoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.DTOs.VehiculoDTO",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.VehiculosEndPoints",
+    "Method": "ObtenerTodosAutorizado",
+    "RelativePath": "vehiculos/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.DTOs.VehiculoDTO, MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.VehiculosEndPoints",
+    "Method": "ObtenerPorId",
+    "RelativePath": "vehiculos/{id:int}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.DTOs.VehiculoDTO",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.VehiculosEndPoints",
+    "Method": "ActualizarVehiculo",
+    "RelativePath": "vehiculos/{id:int}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "crearVehiculoDTO",
+        "Type": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.DTOs.CrearVehiculoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.VehiculosEndPoints",
+    "Method": "BorrarVehiculo",
+    "RelativePath": "vehiculos/{id:int}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.Endpoints.VehiculosEndPoints",
+    "Method": "ObtenerPorNombre",
+    "RelativePath": "vehiculos/obtenerPorNombre/{nombre}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos.DTOs.VehiculoDTO, MinimalApiGesti\u00F3ndeAlquilerdeVeh\u00EDculos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
